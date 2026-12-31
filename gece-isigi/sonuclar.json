@@ -1,0 +1,366 @@
+{
+ "son_ay": "2026-10",
+ "karsilastirilan_aylar": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "alanlar": {
+  "M0": {
+   "ad": "Haspolat–Değirmenlik",
+   "degisim": -7.6,
+   "ga": [
+    -13.5,
+    -1.8
+   ],
+   "p": 0.0195,
+   "kararan_ay": 8,
+   "sira": 3,
+   "gecmis": 12,
+   "koylere_gore": -16.5,
+   "p_holm": 0.0977
+  },
+  "M": {
+   "ad": "Değirmenlik–Dörtyol",
+   "degisim": -13.0,
+   "ga": [
+    -15.1,
+    -10.8
+   ],
+   "p": 0.002,
+   "kararan_ay": 10,
+   "sira": 2,
+   "gecmis": 12,
+   "koylere_gore": -21.3,
+   "p_holm": 0.0137
+  },
+  "M2": {
+   "ad": "Dörtyol–Mağusa",
+   "degisim": 2.7,
+   "ga": [
+    -0.7113,
+    6.3
+   ],
+   "p": 0.2031,
+   "kararan_ay": 3,
+   "sira": 6,
+   "gecmis": 12,
+   "koylere_gore": -7.1,
+   "p_holm": 0.4062
+  },
+  "G": {
+   "ad": "Türkeli–Güzelyurt",
+   "degisim": -8.0,
+   "ga": [
+    -15.5,
+    -0.6679
+   ],
+   "p": 0.0742,
+   "kararan_ay": 7,
+   "sira": 6,
+   "gecmis": 12,
+   "koylere_gore": -16.9,
+   "p_holm": 0.2227
+  },
+  "G2": {
+   "ad": "Gönyeli–Alayköy",
+   "degisim": 7.3,
+   "ga": [
+    2.8,
+    10.8
+   ],
+   "p": 0.0293,
+   "kararan_ay": 2,
+   "sira": 10,
+   "gecmis": 12,
+   "koylere_gore": -3.0,
+   "p_holm": 0.1172
+  },
+  "B": {
+   "ad": "Lefkoşa–Girne (Boğaz)",
+   "degisim": -1.5,
+   "ga": [
+    -5.9,
+    2.6
+   ],
+   "p": 0.5176,
+   "kararan_ay": 7,
+   "sira": 7,
+   "gecmis": 12,
+   "koylere_gore": -11.0,
+   "p_holm": 0.5176
+  },
+  "D": {
+   "ad": "Girne dağ yolu",
+   "degisim": 18.1,
+   "ga": [
+    11.3,
+    23.6
+   ],
+   "p": 0.0059,
+   "kararan_ay": 1,
+   "sira": 11,
+   "gecmis": 12,
+   "koylere_gore": 6.8,
+   "p_holm": 0.0352
+  },
+  "K": {
+   "ad": "Kontrol köyleri",
+   "degisim": 10.6,
+   "ga": [
+    8.7,
+    12.5
+   ],
+   "p": 0.002,
+   "kararan_ay": 0,
+   "sira": 9,
+   "gecmis": 12,
+   "koylere_gore": 0.0
+  },
+  "LC": {
+   "ad": "Lefkoşa merkez (kuzey)",
+   "degisim": 12.6,
+   "ga": [
+    9.6,
+    15.9
+   ],
+   "p": 0.002,
+   "kararan_ay": 0,
+   "sira": 10,
+   "gecmis": 12,
+   "koylere_gore": 1.8
+  },
+  "LW": {
+   "ad": "Gönyeli",
+   "degisim": -2.0,
+   "ga": [
+    -4.4,
+    0.8876
+   ],
+   "p": 0.2617,
+   "kararan_ay": 8,
+   "sira": 8,
+   "gecmis": 12,
+   "koylere_gore": -11.4
+  },
+  "LE": {
+   "ad": "Hamitköy–Haspolat",
+   "degisim": -6.0,
+   "ga": [
+    -10.3,
+    -2.0
+   ],
+   "p": 0.0098,
+   "kararan_ay": 9,
+   "sira": 3,
+   "gecmis": 12,
+   "koylere_gore": -15.0
+  },
+  "LS": {
+   "ad": "Güney Lefkoşa merkezi",
+   "degisim": 5.6,
+   "ga": [
+    3.8,
+    7.4
+   ],
+   "p": 0.0059,
+   "kararan_ay": 1,
+   "sira": 11,
+   "gecmis": 12,
+   "koylere_gore": -4.5
+  },
+  "GC": {
+   "ad": "Girne merkez",
+   "degisim": 10.7,
+   "ga": [
+    4.2,
+    17.3
+   ],
+   "p": 0.0098,
+   "kararan_ay": 1,
+   "sira": 11,
+   "gecmis": 12,
+   "koylere_gore": 0.1001
+  },
+  "GW": {
+   "ad": "Alsancak–Lapta",
+   "degisim": 6.0,
+   "ga": [
+    2.9,
+    8.5
+   ],
+   "p": 0.0078,
+   "kararan_ay": 2,
+   "sira": 7,
+   "gecmis": 12,
+   "koylere_gore": -4.2
+  },
+  "GE": {
+   "ad": "Ozanköy–Çatalköy",
+   "degisim": 15.1,
+   "ga": [
+    9.1,
+    22.4
+   ],
+   "p": 0.002,
+   "kararan_ay": 0,
+   "sira": 10,
+   "gecmis": 12,
+   "koylere_gore": 4.0
+  },
+  "GX": {
+   "ad": "Alagadi kıyısı",
+   "degisim": -15.3,
+   "ga": [
+    -17.7,
+    -12.4
+   ],
+   "p": 0.002,
+   "kararan_ay": 10,
+   "sira": 1,
+   "gecmis": 12,
+   "koylere_gore": -23.4
+  },
+  "MC": {
+   "ad": "Mağusa merkez",
+   "degisim": 7.8,
+   "ga": [
+    4.7,
+    10.7
+   ],
+   "p": 0.0059,
+   "kararan_ay": 1,
+   "sira": 10,
+   "gecmis": 12,
+   "koylere_gore": -2.6
+  },
+  "MI": {
+   "ad": "İskele kıyısı",
+   "degisim": 8.1,
+   "ga": [
+    0.1918,
+    16.1
+   ],
+   "p": 0.0352,
+   "kararan_ay": 2,
+   "sira": 7,
+   "gecmis": 12,
+   "koylere_gore": -2.2
+  },
+  "MY": {
+   "ad": "Yeniboğaziçi–Tuzla",
+   "degisim": 3.0,
+   "ga": [
+    -1.0,
+    6.1
+   ],
+   "p": 0.1699,
+   "kararan_ay": 2,
+   "sira": 7,
+   "gecmis": 12,
+   "koylere_gore": -6.9
+  }
+ },
+ "sehirler": {
+  "Lefkoşa (kuzey)": {
+   "merkez_2013_2025": 13.8,
+   "ceper_2013_2025": 6.3,
+   "artista_ceper_payi": 26.5,
+   "merkez_2025_2026": 12.6,
+   "ceper_2025_2026": -4.1
+  },
+  "Girne": {
+   "merkez_2013_2025": 17.1,
+   "ceper_2013_2025": 82.5,
+   "artista_ceper_payi": 88.2,
+   "merkez_2025_2026": 10.9,
+   "ceper_2025_2026": 7.2
+  },
+  "Mağusa–İskele": {
+   "merkez_2013_2025": 4.2,
+   "ceper_2013_2025": 78.3,
+   "artista_ceper_payi": 92.0,
+   "merkez_2025_2026": 7.8,
+   "ceper_2025_2026": 6.8
+  },
+  "toplam": {
+   "merkez_2013_2025": 11.1,
+   "ceper_2013_2025": 57.7,
+   "artista_ceper_payi": 82.8,
+   "merkez_2025_2026": 10.5,
+   "ceper_2025_2026": 4.7
+  }
+ },
+ "yol_uzun_donem": {
+  "Haspolat–Değirmenlik": {
+   "zirve": 2025,
+   "dip": 2020,
+   "zirveden_dibe": -49.7,
+   "son_yil_zirveye_gore": -7.4
+  },
+  "Değirmenlik–Dörtyol": {
+   "zirve": 2025,
+   "dip": 2020,
+   "zirveden_dibe": -32.9,
+   "son_yil_zirveye_gore": -13.1
+  },
+  "Dörtyol–Mağusa": {
+   "zirve": 2026,
+   "dip": 2020,
+   "zirveden_dibe": -43.5,
+   "son_yil_zirveye_gore": 0.0
+  },
+  "Türkeli–Güzelyurt": {
+   "zirve": 2015,
+   "dip": 2021,
+   "zirveden_dibe": -78.0,
+   "son_yil_zirveye_gore": -34.1
+  },
+  "Gönyeli–Alayköy": {
+   "zirve": 2013,
+   "dip": 2020,
+   "zirveden_dibe": -36.5,
+   "son_yil_zirveye_gore": -12.4
+  },
+  "Lefkoşa–Girne (Boğaz)": {
+   "zirve": 2012,
+   "dip": 2022,
+   "zirveden_dibe": -68.7,
+   "son_yil_zirveye_gore": -40.4
+  },
+  "Girne dağ yolu": {
+   "zirve": 2026,
+   "dip": 2020,
+   "zirveden_dibe": -50.2,
+   "son_yil_zirveye_gore": 0.0
+  }
+ },
+ "uzun_donem_2013_once": {
+  "Haspolat–Değirmenlik": 36.3,
+  "Değirmenlik–Dörtyol": 6.9,
+  "Dörtyol–Mağusa": 49.2,
+  "Türkeli–Güzelyurt": 462.0,
+  "Gönyeli–Alayköy": -18.4,
+  "Lefkoşa–Girne (Boğaz)": -30.3,
+  "Girne dağ yolu": 50.3,
+  "Kontrol köyleri": 44.2,
+  "Lefkoşa merkez (kuzey)": 13.8,
+  "Gönyeli": -18.0,
+  "Hamitköy–Haspolat": 46.7,
+  "Güney Lefkoşa merkezi": -15.0,
+  "Girne merkez": 17.1,
+  "Alsancak–Lapta": 74.4,
+  "Ozanköy–Çatalköy": 83.7,
+  "Alagadi kıyısı": 180.1,
+  "Mağusa merkez": 4.2,
+  "İskele kıyısı": 152.6,
+  "Yeniboğaziçi–Tuzla": -6.2
+ }
+}

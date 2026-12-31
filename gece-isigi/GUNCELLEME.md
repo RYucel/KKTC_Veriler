@@ -10,6 +10,8 @@ Rapor: `index.html`. **Elle düzenlemeyin**, `uret.py` her çalıştığında ü
 | `veri/sinirlar.json` | Harita altlığı (Natural Earth, kamu malı) | Hayır |
 | `sablon.html` | Sayfanın düzyazısı ve tasarımı | Evet |
 | `uret.py` | İstatistik, harita, grafik ve tabloyu üretir | Yöntem değişirse |
+| `og_uret.py` | `og.png` (paylaşım görseli) ve `apple-touch-icon.png` üretir | Tasarım değişirse |
+| `favicon.svg` | Sekme simgesi | Tasarım değişirse |
 | `sonuclar.json` | Düzyazıyı denetlemek için hesaplanan sayılar | Hayır, üretilir |
 
 ## Adımlar
@@ -18,7 +20,8 @@ Rapor: `index.html`. **Elle düzenlemeyin**, `uret.py` her çalıştığında ü
 2. Çalıştırın: `pip install numpy && python uret.py`.
 3. `sonuclar.json` ile `sablon.html` içindeki düzyazıyı karşılaştırın. Başlık, giriş, bölüm başlıkları, yüzdeler, yıllar ve tarihler **elle yazılmıştır**, kendiliğinden değişmez.
 4. `sablon.html` dosyasını düzeltip `uret.py` betiğini yeniden çalıştırın. `index.html` sayfasını tarayıcıda açıp haritadaki etiketlere bakın.
-5. Hepsini birlikte commit edin. `main` dalına giren sürüm GitHub Pages'te yayımlanır.
+5. Başlık değiştiyse `sablon.html` içindeki `og:title` etiketini de değiştirin, sonra `og_uret.py` betiğini çalıştırın. Görsel başlığı ve haritayı `index.html` sayfasından alır.
+6. Hepsini birlikte commit edin. `main` dalına giren sürüm GitHub Pages'te yayımlanır.
 
 ## Yeni veri nasıl alınır?
 
